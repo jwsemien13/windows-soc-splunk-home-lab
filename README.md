@@ -184,6 +184,23 @@ Additional context was reviewed before determining whether the activity represen
 Because the activity originated from the local system within the controlled lab environment, it was assessed as likely benign.
 
 ---
+Lessons Learned
+
+This project demonstrated the importance of analyzing security events in context rather than treating individual alerts as confirmed incidents.
+
+For example, Event ID 4625 indicates a failed authentication, but additional information such as:
+
+Source IP
+Account
+Logon Type
+Timestamp
+Workstation
+
+must be reviewed to determine whether the activity is suspicious.
+
+The project also demonstrated how a SIEM can centralize Windows security telemetry and allow analysts to search and correlate events to identify potential security incidents.
+
+
 
 # SPL Queries
 
